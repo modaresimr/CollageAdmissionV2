@@ -1,0 +1,580 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <_PublishTargetUrl>D:\Ali-Data\Msc\CollageAdmission\publis</_PublishTargetUrl>
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="Areas/SimpleMembershipAdministration/Views/Main/Index.cshtml">
+      <publishTime>04/10/2013 16:21:27</publishTime>
+    </File>
+    <File Include="Areas/SimpleMembershipAdministration/Views/Main/Roles.cshtml">
+      <publishTime>10/19/2014 21:54:30</publishTime>
+    </File>
+    <File Include="Areas/SimpleMembershipAdministration/Views/Main/Users.cshtml">
+      <publishTime>09/10/2013 17:13:20</publishTime>
+    </File>
+    <File Include="Areas/SimpleMembershipAdministration/Views/Web.config">
+      <publishTime>10/19/2014 21:54:30</publishTime>
+    </File>
+    <File Include="Areas/SimpleMembershipAdministration/Views/_ViewStart.cshtml">
+      <publishTime>10/19/2014 21:54:30</publishTime>
+    </File>
+    <File Include="bin/Antlr3.Runtime.dll">
+      <publishTime>10/19/2014 22:07:24</publishTime>
+    </File>
+    <File Include="bin/Antlr3.Runtime.pdb">
+      <publishTime>10/19/2014 22:07:24</publishTime>
+    </File>
+    <File Include="bin/ByndyuSoft.Infrastructure.Web.dll">
+      <publishTime>10/19/2014 21:24:03</publishTime>
+    </File>
+    <File Include="bin/CollageAdmission.DataModel.dll">
+      <publishTime>03/12/2019 08:13:15</publishTime>
+    </File>
+    <File Include="bin/CollageAdmission.DataModel.dll.config">
+      <publishTime>10/19/2016 16:24:44</publishTime>
+    </File>
+    <File Include="bin/CollageAdmission.DataModel.pdb">
+      <publishTime>03/12/2019 08:13:15</publishTime>
+    </File>
+    <File Include="bin/CollageAdmission.dll">
+      <publishTime>12/03/2019 08:13:21</publishTime>
+    </File>
+    <File Include="bin/CollageAdmission.Library.dll">
+      <publishTime>03/12/2019 08:13:15</publishTime>
+    </File>
+    <File Include="bin/CollageAdmission.Library.dll.config">
+      <publishTime>10/19/2014 22:24:43</publishTime>
+    </File>
+    <File Include="bin/CollageAdmission.Library.pdb">
+      <publishTime>03/12/2019 08:13:15</publishTime>
+    </File>
+    <File Include="bin/CollageAdmission.pdb">
+      <publishTime>12/03/2019 08:13:21</publishTime>
+    </File>
+    <File Include="bin/DocumentFormat.OpenXml.dll">
+      <publishTime>01/09/2012 11:24:26</publishTime>
+    </File>
+    <File Include="bin/EntityFramework.dll">
+      <publishTime>10/19/2014 21:56:14</publishTime>
+    </File>
+    <File Include="bin/EntityFramework.SqlServer.dll">
+      <publishTime>10/19/2014 21:56:14</publishTime>
+    </File>
+    <File Include="bin/Microsoft.CSharp.dll">
+      <publishTime>09/26/2012 00:46:08</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Web.Helpers.dll">
+      <publishTime>10/19/2014 22:19:04</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Web.Infrastructure.dll">
+      <publishTime>10/19/2014 21:53:52</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Web.Mvc.dll">
+      <publishTime>10/19/2014 21:24:03</publishTime>
+    </File>
+    <File Include="bin/Newtonsoft.Json.dll">
+      <publishTime>10/19/2014 21:56:17</publishTime>
+    </File>
+    <File Include="bin/System.dll">
+      <publishTime>09/26/2012 00:46:08</publishTime>
+    </File>
+    <File Include="bin/System.Drawing.dll">
+      <publishTime>09/26/2012 00:46:08</publishTime>
+    </File>
+    <File Include="bin/System.EnterpriseServices.dll">
+      <publishTime>09/26/2012 00:46:08</publishTime>
+    </File>
+    <File Include="bin/System.Net.Http.Formatting.dll">
+      <publishTime>10/19/2014 21:56:17</publishTime>
+    </File>
+    <File Include="bin/System.Web.Abstractions.dll">
+      <publishTime>09/26/2012 00:46:08</publishTime>
+    </File>
+    <File Include="bin/System.Web.ApplicationServices.dll">
+      <publishTime>09/26/2012 00:46:08</publishTime>
+    </File>
+    <File Include="bin/System.Web.DynamicData.dll">
+      <publishTime>09/26/2012 00:46:08</publishTime>
+    </File>
+    <File Include="bin/System.Web.Entity.dll">
+      <publishTime>09/26/2012 00:46:08</publishTime>
+    </File>
+    <File Include="bin/System.Web.Helpers.dll">
+      <publishTime>10/19/2014 21:56:17</publishTime>
+    </File>
+    <File Include="bin/System.Web.Http.dll">
+      <publishTime>10/19/2014 21:56:17</publishTime>
+    </File>
+    <File Include="bin/System.Web.Http.WebHost.dll">
+      <publishTime>10/19/2014 21:56:17</publishTime>
+    </File>
+    <File Include="bin/System.Web.Mvc.dll">
+      <publishTime>10/19/2014 21:56:17</publishTime>
+    </File>
+    <File Include="bin/System.Web.Optimization.dll">
+      <publishTime>10/19/2014 21:56:17</publishTime>
+    </File>
+    <File Include="bin/System.Web.Providers.dll">
+      <publishTime>10/19/2014 21:56:17</publishTime>
+    </File>
+    <File Include="bin/System.Web.Razor.dll">
+      <publishTime>10/19/2014 21:56:17</publishTime>
+    </File>
+    <File Include="bin/System.Web.Routing.dll">
+      <publishTime>09/26/2012 00:46:08</publishTime>
+    </File>
+    <File Include="bin/System.Web.Services.dll">
+      <publishTime>09/26/2012 00:46:08</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.Deployment.dll">
+      <publishTime>10/19/2014 21:56:17</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.dll">
+      <publishTime>10/19/2014 21:56:17</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.Razor.dll">
+      <publishTime>10/19/2014 21:56:17</publishTime>
+    </File>
+    <File Include="bin/System.Xml.dll">
+      <publishTime>09/26/2012 00:46:08</publishTime>
+    </File>
+    <File Include="bin/T4MVCExtensions.dll">
+      <publishTime>10/19/2014 22:24:40</publishTime>
+    </File>
+    <File Include="bin/ThoughtWorks.QRCode.dll">
+      <publishTime>09/10/2013 07:22:15</publishTime>
+    </File>
+    <File Include="bin/WebActivator.dll">
+      <publishTime>10/19/2014 21:53:53</publishTime>
+    </File>
+    <File Include="bin/WebGrease.dll">
+      <publishTime>10/19/2014 21:56:17</publishTime>
+    </File>
+    <File Include="bin/WebMatrix.Data.dll">
+      <publishTime>10/24/2015 18:52:48</publishTime>
+    </File>
+    <File Include="bin/WebMatrix.WebData.dll">
+      <publishTime>10/19/2014 22:19:04</publishTime>
+    </File>
+    <File Include="Content/i/ui-bg_glass_100_e4f1fb_1x400.png">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/i/ui-bg_glass_80_d7ebf9_1x400.png">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/i/ui-bg_highlight-hard_100_f2f5f7_1x100.png">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/banner.psd">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/border-bot.gif">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/border.gif">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/box-bg.gif">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/button-bg.gif">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/button-left.gif">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/button-right.gif">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/button.jpg">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/ceit.jpg">
+      <publishTime>10/11/2013 10:39:59</publishTime>
+    </File>
+    <File Include="Content/images/flesh.png">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/footer-bg.gif">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/game.gif">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/header-bg.gif">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/image_87x66.gif">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/logo.gif">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/logo.jpg">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/logo.png">
+      <publishTime>10/13/2013 17:05:36</publishTime>
+    </File>
+    <File Include="Content/images/logo.psd">
+      <publishTime>10/13/2013 17:05:49</publishTime>
+    </File>
+    <File Include="Content/images/main-banner-big.jpg">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/main-banner-big1.jpg">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/main-banner-small.jpg">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/menu/lavalamp-left.gif">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/menu/lavalamp-right.gif">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/menu/right.gif">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/menu/selected-left-sub.gif">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/menu/selected-right-sub.gif">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/menu/submenu-bottom.gif">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/nav-act.gif">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/nav-box-bg.gif">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/nav-box-left.gif">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/nav-box-right.gif">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/nav-left-act.gif">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/nav-right-act.gif">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/next.gif">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/people/ali.jpg">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/people/razzazi.jpg">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/prev.gif">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/spacer.gif">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/images/web.gif">
+      <publishTime>04/10/2013 18:02:40</publishTime>
+    </File>
+    <File Include="Content/jqmodules.min.css">
+      <publishTime>04/10/2013 18:17:18</publishTime>
+    </File>
+    <File Include="Content/jquery-ui-1.8.5.custom.min.css">
+      <publishTime>10/31/2016 11:09:37</publishTime>
+    </File>
+    <File Include="Content/Site.css">
+      <publishTime>07/10/2013 15:51:33</publishTime>
+    </File>
+    <File Include="Content/themes/base/accordion.css">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/all.css">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/autocomplete.css">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/base.css">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/button.css">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/core.css">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/datepicker.css">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/dialog.css">
+      <publishTime>10/31/2016 11:09:34</publishTime>
+    </File>
+    <File Include="Content/themes/base/draggable.css">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-bg_flat_0_aaaaaa_40x100.png">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-bg_flat_75_ffffff_40x100.png">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-bg_glass_55_fbf9ee_1x400.png">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-bg_glass_65_ffffff_1x400.png">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-bg_glass_75_dadada_1x400.png">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-bg_glass_75_e6e6e6_1x400.png">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-bg_glass_95_fef1ec_1x400.png">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-bg_highlight-soft_75_cccccc_1x100.png">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-icons_222222_256x240.png">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-icons_2e83ff_256x240.png">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-icons_454545_256x240.png">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-icons_888888_256x240.png">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-icons_cd0a0a_256x240.png">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/jquery.ui.theme.css">
+      <publishTime>07/10/2013 22:23:16</publishTime>
+    </File>
+    <File Include="Content/themes/base/menu.css">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/progressbar.css">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/resizable.css">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/selectable.css">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/selectmenu.css">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/slider.css">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/sortable.css">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/spinner.css">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/tabs.css">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/theme.css">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Content/themes/base/tooltip.css">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Global.asax">
+      <publishTime>04/10/2013 15:00:27</publishTime>
+    </File>
+    <File Include="packages.config">
+      <publishTime>10/24/2015 18:52:49</publishTime>
+    </File>
+    <File Include="Scripts/jquery-2.1.1.js">
+      <publishTime>10/25/2015 10:33:40</publishTime>
+    </File>
+    <File Include="Scripts/jquery-2.1.1.min.js">
+      <publishTime>10/25/2015 10:33:38</publishTime>
+    </File>
+    <File Include="Scripts/jquery-ui-1.11.1.js">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Scripts/jquery-ui.min-1.11.1.js">
+      <publishTime>10/19/2014 21:56:25</publishTime>
+    </File>
+    <File Include="Scripts/jquery.browser.js">
+      <publishTime>10/25/2015 10:35:48</publishTime>
+    </File>
+    <File Include="Scripts/jquery.unobtrusive-ajax.js">
+      <publishTime>10/19/2014 21:56:48</publishTime>
+    </File>
+    <File Include="Scripts/jquery.unobtrusive-ajax.min.js">
+      <publishTime>10/19/2014 21:56:48</publishTime>
+    </File>
+    <File Include="Scripts/jquery.validate.js">
+      <publishTime>10/19/2014 21:56:26</publishTime>
+    </File>
+    <File Include="Scripts/jquery.validate.min.js">
+      <publishTime>10/19/2014 21:56:26</publishTime>
+    </File>
+    <File Include="Scripts/jquery.validate.unobtrusive.js">
+      <publishTime>10/19/2014 21:56:48</publishTime>
+    </File>
+    <File Include="Scripts/jquery.validate.unobtrusive.min.js">
+      <publishTime>10/19/2014 21:56:48</publishTime>
+    </File>
+    <File Include="Scripts/knockout-3.2.0.debug.js">
+      <publishTime>10/19/2014 21:56:26</publishTime>
+    </File>
+    <File Include="Scripts/knockout-3.2.0.js">
+      <publishTime>10/19/2014 21:56:26</publishTime>
+    </File>
+    <File Include="Scripts/menu.js">
+      <publishTime>04/10/2013 18:01:37</publishTime>
+    </File>
+    <File Include="Scripts/modernizr-2.8.3.js">
+      <publishTime>10/19/2014 21:56:49</publishTime>
+    </File>
+    <File Include="Scripts/_references.js">
+      <publishTime>10/19/2014 21:56:49</publishTime>
+    </File>
+    <File Include="Views/Account/Confirm.cshtml">
+      <publishTime>10/19/2014 21:54:29</publishTime>
+    </File>
+    <File Include="Views/Account/ExternalLoginConfirmation.cshtml">
+      <publishTime>04/10/2013 15:20:33</publishTime>
+    </File>
+    <File Include="Views/Account/ExternalLoginFailure.cshtml">
+      <publishTime>01/21/2013 13:13:33</publishTime>
+    </File>
+    <File Include="Views/Account/ForgotPassword.cshtml">
+      <publishTime>10/19/2014 21:54:29</publishTime>
+    </File>
+    <File Include="Views/Account/ForgotPasswordMessage.cshtml">
+      <publishTime>10/19/2014 21:54:29</publishTime>
+    </File>
+    <File Include="Views/Account/Login.cshtml">
+      <publishTime>09/10/2013 15:40:27</publishTime>
+    </File>
+    <File Include="Views/Account/Manage.cshtml">
+      <publishTime>10/11/2013 09:37:35</publishTime>
+    </File>
+    <File Include="Views/Account/PasswordReset.cshtml">
+      <publishTime>10/19/2014 21:54:29</publishTime>
+    </File>
+    <File Include="Views/Account/PasswordResetSuccess.cshtml">
+      <publishTime>10/19/2014 21:54:29</publishTime>
+    </File>
+    <File Include="Views/Account/Register.cshtml">
+      <publishTime>04/10/2013 17:03:50</publishTime>
+    </File>
+    <File Include="Views/Account/Thanks.cshtml">
+      <publishTime>10/19/2014 21:54:29</publishTime>
+    </File>
+    <File Include="Views/Account/_ChangePasswordPartial.cshtml">
+      <publishTime>07/10/2013 14:36:35</publishTime>
+    </File>
+    <File Include="Views/Account/_ExternalLoginsListPartial.cshtml">
+      <publishTime>01/21/2013 13:13:33</publishTime>
+    </File>
+    <File Include="Views/Account/_ForgetPasswordPartial.cshtml">
+      <publishTime>04/10/2013 15:20:33</publishTime>
+    </File>
+    <File Include="Views/Account/_LoginPartial.cshtml">
+      <publishTime>10/19/2016 17:20:26</publishTime>
+    </File>
+    <File Include="Views/Account/_LoginSuccess.cshtml">
+      <publishTime>01/21/2013 13:13:33</publishTime>
+    </File>
+    <File Include="Views/Account/_RegisterPartial.cshtml">
+      <publishTime>05/10/2013 21:05:28</publishTime>
+    </File>
+    <File Include="Views/Account/_RegisterSuccess.cshtml">
+      <publishTime>01/21/2013 13:13:33</publishTime>
+    </File>
+    <File Include="Views/Account/_RemoveExternalLoginsPartial.cshtml">
+      <publishTime>04/10/2013 15:20:33</publishTime>
+    </File>
+    <File Include="Views/Account/_ResetPasswordPartial.cshtml">
+      <publishTime>04/10/2013 15:20:33</publishTime>
+    </File>
+    <File Include="Views/Account/_SetPasswordPartial.cshtml">
+      <publishTime>04/10/2013 15:20:33</publishTime>
+    </File>
+    <File Include="Views/Admission/GetPrefrencesUser.cshtml">
+      <publishTime>10/20/2013 20:09:28</publishTime>
+    </File>
+    <File Include="Views/Admission/Index.cshtml">
+      <publishTime>10/28/2015 09:22:56</publishTime>
+    </File>
+    <File Include="Views/Home/Index.cshtml">
+      <publishTime>10/19/2014 22:23:56</publishTime>
+    </File>
+    <File Include="Views/NotSupported/Index.cshtml">
+      <publishTime>11/24/2018 12:19:13</publishTime>
+    </File>
+    <File Include="Views/Professor/1ChoosePrefrences.cshtml">
+      <publishTime>10/11/2013 10:28:22</publishTime>
+    </File>
+    <File Include="Views/Professor/ChoosePrefrences.cshtml">
+      <publishTime>10/31/2016 11:11:43</publishTime>
+    </File>
+    <File Include="Views/Professor/Index.cshtml">
+      <publishTime>09/10/2013 15:26:03</publishTime>
+    </File>
+    <File Include="Views/Professor/PrintPrefrences.cshtml">
+      <publishTime>10/25/2015 11:26:56</publishTime>
+    </File>
+    <File Include="Views/Shared/Error.cshtml">
+      <publishTime>04/10/2013 17:57:54</publishTime>
+    </File>
+    <File Include="Views/Shared/_Layout.cshtml">
+      <publishTime>10/19/2016 17:11:51</publishTime>
+    </File>
+    <File Include="Views/Shared/_LogonPartial.cshtml">
+      <publishTime>04/10/2013 19:03:28</publishTime>
+    </File>
+    <File Include="Views/Shared/_SharePartial.cshtml">
+      <publishTime>04/10/2013 15:20:33</publishTime>
+    </File>
+    <File Include="Views/Shared/_TextInPartial.cshtml">
+      <publishTime>02/15/2013 15:12:12</publishTime>
+    </File>
+    <File Include="Views/Shared/_TwoColumn.cshtml">
+      <publishTime>03/12/2019 08:10:11</publishTime>
+    </File>
+    <File Include="Views/Student/ChoosePrefrences.cshtml">
+      <publishTime>10/24/2017 15:11:10</publishTime>
+    </File>
+    <File Include="Views/Student/Index.cshtml">
+      <publishTime>04/10/2013 18:56:05</publishTime>
+    </File>
+    <File Include="Views/Student/PrintPrefrences.cshtml">
+      <publishTime>10/11/2013 10:48:38</publishTime>
+    </File>
+    <File Include="Views/Web.config">
+      <publishTime>04/10/2013 15:00:27</publishTime>
+    </File>
+    <File Include="Views/_ViewStart.cshtml">
+      <publishTime>04/10/2013 18:42:53</publishTime>
+    </File>
+    <File Include="Web.config">
+      <publishTime>03/12/2019 08:13:17</publishTime>
+    </File>
+  </ItemGroup>
+</Project>

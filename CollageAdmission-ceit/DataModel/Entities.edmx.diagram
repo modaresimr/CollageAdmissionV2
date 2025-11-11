@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="2.0" xmlns:edmx="http://schemas.microsoft.com/ado/2008/10/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2008/10/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="23dc2f10804144618408be1fcda23dbe" Name="Diagram1" ZoomLevel="100">
+        <EntityTypeShape EntityType="CollageModel.webpages_Membership" Width="1.5" PointX="0.75" PointY="3.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="CollageModel.webpages_Roles" Width="1.5" PointX="0.75" PointY="1.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="CollageModel.UserPrefrence" Width="1.5" PointX="6.125" PointY="4.25" />
+        <EntityTypeShape EntityType="CollageModel.Field" Width="1.5" PointX="0.75" PointY="8" />
+        <EntityTypeShape EntityType="CollageModel.User" Width="1.5" PointX="3" PointY="3.5" />
+        <AssociationConnector Association="CollageModel.FK_Users_Fields" />
+        <AssociationConnector Association="CollageModel.FK_UserPrefrences_Users" />
+        <AssociationConnector Association="CollageModel.FK_UserPrefrences_Users1" />
+        <AssociationConnector Association="CollageModel.FK_webpages_Membership_Users" />
+        <AssociationConnector Association="CollageModel.webpages_UsersInRoles" />
+        <EntityTypeShape EntityType="CollageModel.asatid" Width="1.5" PointX="3.375" PointY="0.75" />
+        <EntityTypeShape EntityType="CollageModel.daneshjoo" Width="1.5" PointX="5.375" PointY="0.75" />
+        <EntityTypeShape EntityType="CollageModel.Config" Width="1.5" PointX="7.375" PointY="0.75" />
+        </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

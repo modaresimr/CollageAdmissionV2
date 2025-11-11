@@ -1,0 +1,244 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="CollageModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <!--Errors Found During Generation:
+warning 6002: The table/view 'Collage.dbo.asatid' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+  <EntityType Name="asatid">
+    <Key>
+      <PropertyRef Name="Id" />
+      <PropertyRef Name="Family" />
+      <PropertyRef Name="Zarfiat" />
+      <PropertyRef Name="Reshte" />
+      <PropertyRef Name="Email" />
+    </Key>
+    <Property Name="Id" Type="int" Nullable="false" />
+    <Property Name="Family" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Zarfiat" Type="int" Nullable="false" />
+    <Property Name="Reshte" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Email" Type="nvarchar" MaxLength="150" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Config">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Name" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Value" Type="nvarchar" MaxLength="50" Nullable="false" />
+  </EntityType>
+  <!--Errors Found During Generation:
+warning 6002: The table/view 'Collage.dbo.daneshjoo' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+  <EntityType Name="daneshjoo">
+    <Key>
+      <PropertyRef Name="Id" />
+      <PropertyRef Name="Daneshjooii" />
+      <PropertyRef Name="FamilyName" />
+      <PropertyRef Name="Reshte" />
+      <PropertyRef Name="VorodType" />
+      <PropertyRef Name="Vaziat" />
+      <PropertyRef Name="CodeMelli" />
+    </Key>
+    <Property Name="Id" Type="int" Nullable="false" />
+    <Property Name="Daneshjooii" Type="int" Nullable="false" />
+    <Property Name="FamilyName" Type="nvarchar" MaxLength="150" Nullable="false" />
+    <Property Name="Reshte" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="VorodType" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Vaziat" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="CodeMelli" Type="nvarchar" MaxLength="10" Nullable="false" />
+    <Property Name="Email2" Type="nvarchar" MaxLength="150" />
+    <Property Name="EmailUni" Type="nvarchar" MaxLength="150" />
+  </EntityType>
+  <EntityType Name="Fields">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Name" Type="nvarchar" MaxLength="50" Nullable="false" />
+  </EntityType>
+  <EntityType Name="UserPrefrences">
+    <Key>
+      <PropertyRef Name="PreferenceId" />
+    </Key>
+    <Property Name="PreferenceId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="UserId" Type="int" Nullable="false" />
+    <Property Name="PreferenceUserId" Type="int" Nullable="false" />
+    <Property Name="Order" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Users">
+    <Key>
+      <PropertyRef Name="UserId" />
+    </Key>
+    <Property Name="UserId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="UserName" Type="nvarchar" MaxLength="56" Nullable="false" />
+    <Property Name="Name" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Family" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Status" Type="int" Nullable="false" />
+    <Property Name="FieldId" Type="int" Nullable="false" />
+    <Property Name="Valence" Type="int" Nullable="false" />
+    <Property Name="WebPage" Type="nvarchar" MaxLength="200" />
+    <Property Name="Email" Type="nvarchar" MaxLength="250" />
+    <Property Name="Hash" Type="nvarchar" MaxLength="150" />
+  </EntityType>
+  <EntityType Name="webpages_Membership">
+    <Key>
+      <PropertyRef Name="UserId" />
+    </Key>
+    <Property Name="UserId" Type="int" Nullable="false" />
+    <Property Name="CreateDate" Type="datetime" />
+    <Property Name="ConfirmationToken" Type="nvarchar" MaxLength="128" />
+    <Property Name="IsConfirmed" Type="bit" />
+    <Property Name="LastPasswordFailureDate" Type="datetime" />
+    <Property Name="PasswordFailuresSinceLastSuccess" Type="int" Nullable="false" />
+    <Property Name="Password" Type="nvarchar" MaxLength="128" Nullable="false" />
+    <Property Name="PasswordChangedDate" Type="datetime" />
+    <Property Name="PasswordSalt" Type="nvarchar" MaxLength="128" Nullable="false" />
+    <Property Name="PasswordVerificationToken" Type="nvarchar" MaxLength="128" />
+    <Property Name="PasswordVerificationTokenExpirationDate" Type="datetime" />
+  </EntityType>
+  <EntityType Name="webpages_Roles">
+    <Key>
+      <PropertyRef Name="RoleId" />
+    </Key>
+    <Property Name="RoleId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="RoleName" Type="nvarchar" MaxLength="256" Nullable="false" />
+  </EntityType>
+  <EntityType Name="webpages_UsersInRoles">
+    <Key>
+      <PropertyRef Name="UserId" />
+      <PropertyRef Name="RoleId" />
+    </Key>
+    <Property Name="UserId" Type="int" Nullable="false" />
+    <Property Name="RoleId" Type="int" Nullable="false" />
+  </EntityType>
+  <Association Name="fk_RoleId">
+    <End Role="webpages_Roles" Type="Self.webpages_Roles" Multiplicity="1" />
+    <End Role="webpages_UsersInRoles" Type="Self.webpages_UsersInRoles" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="webpages_Roles">
+        <PropertyRef Name="RoleId" />
+      </Principal>
+      <Dependent Role="webpages_UsersInRoles">
+        <PropertyRef Name="RoleId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="fk_UserId">
+    <End Role="Users" Type="Self.Users" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="webpages_UsersInRoles" Type="Self.webpages_UsersInRoles" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Users">
+        <PropertyRef Name="UserId" />
+      </Principal>
+      <Dependent Role="webpages_UsersInRoles">
+        <PropertyRef Name="UserId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_UserPrefrences_Users">
+    <End Role="Users" Type="Self.Users" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="UserPrefrences" Type="Self.UserPrefrences" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Users">
+        <PropertyRef Name="UserId" />
+      </Principal>
+      <Dependent Role="UserPrefrences">
+        <PropertyRef Name="UserId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_UserPrefrences_Users1">
+    <End Role="Users" Type="Self.Users" Multiplicity="1" />
+    <End Role="UserPrefrences" Type="Self.UserPrefrences" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Users">
+        <PropertyRef Name="UserId" />
+      </Principal>
+      <Dependent Role="UserPrefrences">
+        <PropertyRef Name="PreferenceUserId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Users_Fields">
+    <End Role="Fields" Type="Self.Fields" Multiplicity="1" />
+    <End Role="Users" Type="Self.Users" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Fields">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="Users">
+        <PropertyRef Name="FieldId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_webpages_Membership_Users">
+    <End Role="Users" Type="Self.Users" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="webpages_Membership" Type="Self.webpages_Membership" Multiplicity="0..1" />
+    <ReferentialConstraint>
+      <Principal Role="Users">
+        <PropertyRef Name="UserId" />
+      </Principal>
+      <Dependent Role="webpages_Membership">
+        <PropertyRef Name="UserId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="CollageModelStoreContainer">
+    <EntitySet Name="Config" EntityType="Self.Config" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Fields" EntityType="Self.Fields" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="UserPrefrences" EntityType="Self.UserPrefrences" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Users" EntityType="Self.Users" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="webpages_Membership" EntityType="Self.webpages_Membership" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="webpages_Roles" EntityType="Self.webpages_Roles" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="webpages_UsersInRoles" EntityType="Self.webpages_UsersInRoles" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="asatid" EntityType="Self.asatid" store:Type="Tables" store:Schema="dbo">
+      <DefiningQuery>SELECT 
+    [asatid].[Id] AS [Id], 
+    [asatid].[Family] AS [Family], 
+    [asatid].[Zarfiat] AS [Zarfiat], 
+    [asatid].[Reshte] AS [Reshte], 
+    [asatid].[Email] AS [Email]
+    FROM [dbo].[asatid] AS [asatid]</DefiningQuery>
+    </EntitySet>
+    <EntitySet Name="daneshjoo" EntityType="Self.daneshjoo" store:Type="Tables" store:Schema="dbo">
+      <DefiningQuery>SELECT 
+    [daneshjoo].[Id] AS [Id], 
+    [daneshjoo].[Daneshjooii] AS [Daneshjooii], 
+    [daneshjoo].[FamilyName] AS [FamilyName], 
+    [daneshjoo].[Reshte] AS [Reshte], 
+    [daneshjoo].[VorodType] AS [VorodType], 
+    [daneshjoo].[Vaziat] AS [Vaziat], 
+    [daneshjoo].[CodeMelli] AS [CodeMelli], 
+    [daneshjoo].[Email2] AS [Email2], 
+    [daneshjoo].[EmailUni] AS [EmailUni]
+    FROM [dbo].[daneshjoo] AS [daneshjoo]</DefiningQuery>
+    </EntitySet>
+    <AssociationSet Name="fk_RoleId" Association="Self.fk_RoleId">
+      <End Role="webpages_Roles" EntitySet="webpages_Roles" />
+      <End Role="webpages_UsersInRoles" EntitySet="webpages_UsersInRoles" />
+    </AssociationSet>
+    <AssociationSet Name="fk_UserId" Association="Self.fk_UserId">
+      <End Role="Users" EntitySet="Users" />
+      <End Role="webpages_UsersInRoles" EntitySet="webpages_UsersInRoles" />
+    </AssociationSet>
+    <AssociationSet Name="FK_UserPrefrences_Users" Association="Self.FK_UserPrefrences_Users">
+      <End Role="Users" EntitySet="Users" />
+      <End Role="UserPrefrences" EntitySet="UserPrefrences" />
+    </AssociationSet>
+    <AssociationSet Name="FK_UserPrefrences_Users1" Association="Self.FK_UserPrefrences_Users1">
+      <End Role="Users" EntitySet="Users" />
+      <End Role="UserPrefrences" EntitySet="UserPrefrences" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Users_Fields" Association="Self.FK_Users_Fields">
+      <End Role="Fields" EntitySet="Fields" />
+      <End Role="Users" EntitySet="Users" />
+    </AssociationSet>
+    <AssociationSet Name="FK_webpages_Membership_Users" Association="Self.FK_webpages_Membership_Users">
+      <End Role="Users" EntitySet="Users" />
+      <End Role="webpages_Membership" EntitySet="webpages_Membership" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

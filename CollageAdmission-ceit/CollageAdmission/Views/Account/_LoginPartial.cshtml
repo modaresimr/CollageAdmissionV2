@@ -1,0 +1,42 @@
+﻿@model CollageAdmission.Models.LoginModel
+@using Mehr.Web.Mvc.Html
+
+
+@*using (Ajax.EnhancedForm(MVC.Account.Login(), "LoginForm-"+DateTime.Now.Ticks, true, new AjaxOptions() { }))*@
+@using (Html.BeginForm(MVC.Account.Login(),FormMethod.Post))
+{
+    <section id="loginForm">
+        <h3>لطفا برای ورود، نام کاربری و گذرواژه خود را وارد نمایید.</h3>
+        
+        <input type="hidden" name="ReturnUrl" value="@Request.QueryString["ReturnUrl"]"/>
+        <fieldset>
+            <legend>فرم ورود</legend>
+            @Html.AntiForgeryToken()
+            <div class="validation-summary-errors">@Html.ValueFor(p=>p.ErrorMessage)</div>
+            @Html.EnhancedTextBoxField(m => m.UserName, new { @class = "latin" })
+
+            @Html.EnhancedPasswordField(m => m.Password, new { @class = "latin" })
+
+
+            <div class="clear"></div>
+            <input type="submit" class="btn" value="ورود" />
+            <h2>در صورت بروز هرگونه مشکل لطفا با ایمیل modaresi@aut.ac.ir تماس حاصل نمایید.</h2>
+        </fieldset>
+
+
+    </section>
+}
+@*
+<section class="social" id="socialLoginForm">
+    <h3>یا در صورتی که می خواهید از OpenId استفاده کنید.</h3>
+        <fieldset style="height:245px;">
+            <legend>فرم ورود</legend>
+            با استفاده از OpenID کاربران وب نیازی به خاطر سپردن نام کاربری و گذرواژه نخواهند داشت. به جای آن، تنها به ثبت نام در یک وب‌گاهِ «ارائه هویت» مانند گوگل یا فیس بوک نیاز خواهند داشت. به عبارت دیگر اپن‌آی‌دی سامانه تایید هویت دیجیتالی مرکزی است.
+            <a href="#">بیشتر بدانید...</a>
+            <br />
+            <br />
+            @Html.Action("ExternalLoginsList","Account" ,new { ReturnUrl = ViewBag.ReturnUrl })
+            </fieldset>
+    
+</section>
+*@

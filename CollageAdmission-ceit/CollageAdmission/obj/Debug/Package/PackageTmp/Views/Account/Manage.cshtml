@@ -1,0 +1,20 @@
+﻿@model CollageAdmission.Models.LocalPasswordModel
+@{
+    ViewBag.Title = "تغییر گذرواژه";
+}
+
+<p class="message-success">@ViewBag.StatusMessage</p>
+
+<p>جهت برقراری امنیت بیشتر در سامانه لطفا گذرواژه خود را تغییر دهید.
+    <br/>
+    شما با نام کاربری <strong>@User.Identity.Name</strong> وارد سیستم شده اید.</p>
+
+@if (ViewBag.HasLocalPassword)
+{
+    @Html.Partial("_ChangePasswordPartial")
+}
+else
+{ 
+    @Html.Partial("_SetPasswordPartial")
+}
+

@@ -1,0 +1,16 @@
+﻿@using CollageAdmission.DataModel
+@model CollageAdmission.Models.UserPreferencesModel
+
+<table style="width: 100%;font-family: b nazanin;text-align: center">
+            <tr style="background-color: lightgray">
+                <th style="width: 10%">اولویت</th>
+                <th style="width: 90%">نام </th>
+            </tr>
+            @foreach (var item in Model.UserPreferences)
+            {
+                <tr>
+                    <td>@item.Order</td>
+                    <td>@item.PrefrenceName</td>
+                </tr>
+            }
+        </table>

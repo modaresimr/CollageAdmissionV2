@@ -1,0 +1,117 @@
+﻿@{
+    
+    Layout = "_Layout.cshtml";
+}
+<div class="twoCol">
+    <!--
+    <div class="section">
+   
+        <div class="box">
+            <div class="inner">
+                <h2>ارزیابی و سطح بندی کیفی نرم افزار</h2>
+                با توجه به عرضه نرم افزارهای گوناگون و متفاوت یکی از نیازهای اصلی مشتریان شناسایی سطح کیفیت نرم افزار مورد خریداری آنهاست که با توجه به عدم 
+										  وجود ابزار و مکانیزمی قدرمتند و کارا تعیین سطح کیفی نرم افزار را دشوار نموده است
+										  <br>
+                در این کار با روشی ساختار یافته و مکانیزه اقدام به تعیین سطح کیفی نرم افزار می نماییم
+										  
+                
+            </div>
+        </div>
+   
+    </div>
+-->
+    <div class="wrapper">
+        <div class="col-1 maxheight">
+            <!-- box begin -->
+            <div class="box maxheight">
+                <div class="inner">
+                    <h2>اطلاعیه ها</h2>
+                    <ul class="list1">
+                        <li>
+                            <p>مهلت انتخاب دانشجویان: روز یک شنبه ۱۷ آذر ماه است.</p>
+                            <p>مهلت انتخاب اساتید راهنما: روز چهارشنبه ۲۰ آذر ماه است.</p>
+
+                        </li>
+                        <li>
+                            <p>توجه داشته باشید در صورت عدم تحویل پرینت اولویت تکمیل شده به آموزش تحصیلات تکمیلی، انتخاب شما مورد قبول نخواهد بود.</p>
+
+                        </li>
+                  
+
+                    </ul>
+
+                </div>
+            </div>
+
+            <!-- box end -->
+        </div>
+        <div class="col-2 maxheight">
+            <!-- box begin -->
+            <div class="box maxheight">
+
+                <div class="inner">
+                    <h2>@ViewBag.Title</h2>
+                    @RenderBody()
+
+                </div>
+
+            </div>
+            <!-- box end -->
+        </div>
+
+    </div>
+</div>
+
+@section ExteraContent {
+    
+    <div class="col-1 maxheight">
+        <!-- box begin -->
+        <div class="box maxheight">
+
+            <div class="inner">
+                <h2>پیام رییس دانشکده</h2>
+
+                <p style="text-align: justify;" dir="RTL">
+                    دانشکده مهندسی کامپیوتر و فناوری اطلاعات از زمان تاسیس در سال 1373 با تلاش اساتید توانمند و دانشجویان مستعد و سخت کوش توانسته است فارغ التحصیلان شایسته ای در عرصه های علمی و صنعتی به جامعه تقدیم نماید.
+                    <br/>
+                    مفتخرم به اطلاع برسانم که در رتبه بندی دانشگاههای جهان در سال جاری در رشته کامپیوتر ،نام دانشگاه صنعتی امیرکبیر در کنار دانشگاه های مشهور دنیا در رتبه 150 تا 200 قرار گرفته است.
+                <br/>امیدوارم همچون گذشته ، بتوانیم با کمک یکدیگر در جهت نیل به اهداف عالی میهن عزیزمان، گام های موثر و بلندی برداریم.
+                    </p>
+                
+            </div>
+
+        </div>
+        <!-- box end -->
+    </div>
+    <div class="col-2 maxheight">
+        <!-- box begin -->
+        <div class="box maxheight">
+
+            <div class="inner">
+                <h2>پیوندها</h2>
+                <p>
+                    <a href="http://ceit.aut.ac.ir" target="_blank">دانشکده مهندسی کامپیوتر و فن آوری اطلاعات </a>
+                </p>
+                <p>
+                    <a href="http://aut.ac.ir" target="_blank">دانشگاه صنعتی امیرکبیر(پلی تکنیک تهران) </a>
+                </p>
+                <p>
+                    <a href="http://ceit.aut.ac.ir/autcms/computer-engineering/fa/department/tels" target="_blank">دفترچه تلفن دانشکده</a>
+                </p>
+                <p>
+                    <a href="#" target="_blank">ادامه</a>
+                </p>
+                <br/>
+                <div class="clear"></div>
+            </div>
+
+
+        </div>
+        <!-- box end -->
+
+    </div>
+}
+@section Head
+{
+    @RenderSection("Head", false)
+}

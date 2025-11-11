@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.27703.2035
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CollageAdmission", "CollageAdmission\CollageAdmission.csproj", "{390FC44B-360C-451B-8EC1-04F4F0C4FADC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Library", "Library\Library.csproj", "{9B573DC7-4504-4665-8189-A29400CEDAD1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataModel", "DataModel\DataModel.csproj", "{07169AB5-B99E-42CD-BE32-A2BE97BD52DC}"
+EndProject
+Project("{E53339B2-1760-4266-BCC7-CA923CBCF16C}") = "docker-compose", "docker-compose.dcproj", "{8E8CC209-E13A-405B-BC5F-DD9E64F34BD5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{390FC44B-360C-451B-8EC1-04F4F0C4FADC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{390FC44B-360C-451B-8EC1-04F4F0C4FADC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{390FC44B-360C-451B-8EC1-04F4F0C4FADC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{390FC44B-360C-451B-8EC1-04F4F0C4FADC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9B573DC7-4504-4665-8189-A29400CEDAD1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B573DC7-4504-4665-8189-A29400CEDAD1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9B573DC7-4504-4665-8189-A29400CEDAD1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9B573DC7-4504-4665-8189-A29400CEDAD1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{07169AB5-B99E-42CD-BE32-A2BE97BD52DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{07169AB5-B99E-42CD-BE32-A2BE97BD52DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{07169AB5-B99E-42CD-BE32-A2BE97BD52DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{07169AB5-B99E-42CD-BE32-A2BE97BD52DC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8E8CC209-E13A-405B-BC5F-DD9E64F34BD5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8E8CC209-E13A-405B-BC5F-DD9E64F34BD5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8E8CC209-E13A-405B-BC5F-DD9E64F34BD5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8E8CC209-E13A-405B-BC5F-DD9E64F34BD5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {750544FC-3540-4E3E-AAF0-B0D420265F7D}
+	EndGlobalSection
+EndGlobal

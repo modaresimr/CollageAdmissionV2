@@ -1,0 +1,34 @@
+﻿@using System.Globalization;
+@{
+    var Database = new CollageAdmission.DataModel.Entities();
+    var prof_date = DateTime.Parse(Database.Configs.First(p => p.Name == "prof_date").Value);
+    var student_date = DateTime.Parse(Database.Configs.First(p => p.Name == "student_date").Value);
+    var prof_date_pers = prof_date.ToString("dddd d MMMM yyyy ساعت hh:mm", new CultureInfo("fa-IR"));
+    var student_date_pers = student_date.ToString("dddd d MMMM yyyy ساعت hh:mm", new CultureInfo("fa-IR"));
+
+    var current_date_pers = DateTime.Now.ToString("dddd d MMMM yyyy ساعت hh:mm", new CultureInfo("fa-IR"));
+
+}
+@{Layout = null;}
+<h2>اطلاعیه ها</h2>
+<ul class="list1">
+    <li>
+
+        <p>مهلت انتخاب دانشجویان: روز @student_date_pers است.</p>
+        <p>
+            مهلت انتخاب اساتید راهنما: روز  @prof_date_pers
+            است.
+        </p>
+        <p>
+            زمان الان: @current_date_pers
+        </p>
+
+    </li>
+    @*                        <li>
+            <p>توجه داشته باشید در صورت عدم تحویل پرینت اولویت تکمیل شده به آموزش تحصیلات تکمیلی، انتخاب شما مورد قبول نخواهد بود.</p>
+
+        </li>*@
+
+
+</ul>
+

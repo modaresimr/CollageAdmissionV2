@@ -1,0 +1,155 @@
+﻿@using System.Drawing
+@using System.Globalization
+@using CollageAdmission.Helpers
+@using Mehr.Web.Mvc.Html
+@model CollageAdmission.Models.UserPreferencesModel
+
+@{
+    ViewBag.Title = "انتخاب اولویت";
+    
+}
+
+<script type="text/javascript">
+    function getConfirmation() {
+        
+        if (confirm(' با انتخاب گزینه تایید، امکان ویرایش آن را نخواهید داشت.آیا مطمئن هستید؟ ')) {
+            return confirm(' انتخاب استاد راهنما نهایی می شود. آیا مطمئن هستید؟');
+        }
+        return false;
+    }
+
+
+    function reorder(thi) {
+        for (var i = 0; i < thi.children.length; i++) {
+            thi.children[i].firstElementChild.value = i + 1;
+            thi.children[i].children[1].innerText = i + 1;
+
+        }
+    }
+    $(function () {
+
+        $("#CardsSortable").sortable({
+            stop: function (event, ui) {
+                reorder(this);
+            }
+
+        });
+
+        //$("#CardsSortable").disableSelection();
+        reorder($("#CardsSortable")[0]);
+    });
+
+</script>
+<h2>
+    نام: @Request.GetUser().Name @Request.GetUser().Family
+<br/>
+نام کاربری: @Request.GetUser().UserName
+        <br/>
+    
+    </h2>
+@{
+    var error=TempData["error"];
+    
+    if (error != null)
+    {
+        <text>
+            
+            <div style="width: 100%; vertical-align: middle;text-align: center;padding-top: 20px;height: 40px; background-color: lightcoral">
+                
+                @error
+            </div>    
+
+        </text>
+    }
+}
+@{
+    var message = TempData["Message"];
+    
+    if (message != null)
+    {
+        <text>
+            <div style="width: 100%; vertical-align: middle;text-align: center;padding-top: 20px;height: 40px; background-color: greenyellow">
+                @message
+            </div>    
+
+        </text>
+    }
+}
+
+@if (Request.GetUser(true).Status == 1)
+{
+    using (Html.BeginForm(MVC.Professor.ChoosePrefrences(), FormMethod.Post))
+    {
+        <section >
+            <h3>لطفا در ورود اطلاعات دقت کنید. این فرم به صورت مستقیم در انتخاب موثر است.</h3>
+
+        
+            <fieldset>
+                <legend>فرم ثبت اولویت ها</legend>
+                @Html.AntiForgeryToken()
+            
+                <br />
+                لطفا برای انتخاب اولویت با جابجا کردن ترتیب زیر اولویت ها را انتخاب نمایید.
+                <br />
+                <br />
+                <ul id="CardsSortable">
+                    @for (int i = 0; i < Model.UserPreferences.Count(); i++)
+                    {
+                        <li class='ui-state-default'>
+                            @Html.HiddenFor(model => model.UserPreferences[i].Order)
+                            <span></span>
+                            @Html.HiddenFor(model => model.UserPreferences[i].PrefrenceId)
+                            <span class='ui-icon ui-icon-arrowthick-2-n-s'></span>
+                            
+                            @Html.HiddenFor(model => model.UserPreferences[i].UserId)
+                            نام: @Model.UserPreferences[i].PrefrenceName
+                        
+
+
+                        </li>
+                    }
+                </ul>
+                <div class="clear"></div>
+                <br/>
+                توجه داشته باشید، پس از انتخاب گزینه تایید، دیگر امکان ویرایش اولویت ها وجود <strong>ندارد.</strong> لطفا در پر کردن اطلاعات نهایت دقت را داشته باشید.
+                <br/>
+                <br/>
+                <input type="submit" class="btn" value="ثبت قطعی و چاپ" onclick=" return getConfirmation() " />
+
+            </fieldset>
+
+
+        </section>
+    }
+}
+else
+{
+    <fieldset>
+        
+        <legend></legend>       
+        <br/>
+        لطفا فقط از طریق <a href="/Professor/PrintPrefrences" class="btn "> چاپ صفحه</a> صفحه را چاپ کرده و به آموزش تحویل دهید. <br/>
+        <br/>
+        <table style="width: 100%">
+            <tr style="background-color: lightgray">
+                <th style="width: 10%">اولویت</th> 
+                <th style="width: 90%">نام استاد</th>
+            </tr>
+            @foreach (var item in Model.UserPreferences)
+            {
+                <tr>
+                    <td>@item.Order</td>
+                    <td>@item.PrefrenceName</td>
+                </tr>
+            }
+        </table>
+        <label>کد تایید: @Model.ValidationCode</label>
+            
+            
+    </fieldset>
+    <br/>
+    
+    <a id="print" href="/Professor/PrintPrefrences" class="btn "> چاپ صفحه</a>
+    
+    
+}

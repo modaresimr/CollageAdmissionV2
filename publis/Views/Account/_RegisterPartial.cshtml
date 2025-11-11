@@ -1,0 +1,24 @@
+﻿@model CollageAdmission.Models.RegisterModel
+@using Mehr.Web.Mvc.Html
+
+@using (Ajax.EnhancedForm(MVC.Account.Register(), "registerForm"+DateTime.Now.Ticks,true, new AjaxOptions() { }))
+{
+    <section id="registerForm">
+        <h3>لطفا برای ثبت نام اطلاعات خود را وارد نمایید.</h3>
+        <fieldset>
+            <legend>فرم ثبت نام</legend>
+            <input type="hidden" name="ReturnUrl" value="@Request.QueryString["ReturnUrl"]"/>
+            @Html.AntiForgeryToken()
+            <div class="validation-summary-errors">@Html.ValueFor(p=>p.ErrorMessage)</div>
+            @Html.EnhancedTextBoxField(m => m.Name)
+            @Html.EnhancedTextBoxField(m => m.Family)
+            @Html.EnhancedTextBoxField(m => m.UserName, new { @class = "latin" })
+            @Html.EnhancedPasswordField(m => m.Password, new { @class = "latin" })
+            @Html.EnhancedPasswordField(m => m.ConfirmPassword, new { @class = "latin" })
+            @Html.EnhanceEnumListField(model => model.Field, new { @class = "latin" })
+            
+
+            <input type="submit" value="ثبت نام" />
+        </fieldset>
+    </section>
+}

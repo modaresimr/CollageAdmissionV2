@@ -1,0 +1,119 @@
+﻿@using System.Globalization
+@using CollageAdmission.Helpers
+@model CollageAdmission.Models.UserPreferencesModel
+
+@{
+    ViewBag.Title = "پرینت اولویت";
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>پرینت فرم انتخاب اولویت دانشجو</title>
+
+    
+    <style>
+        h2 {
+            font-family: "B homa", tahoma;
+            font-size: 18px;
+        }
+
+        body {
+            font-family: "B Nazanin", tahoma;
+            font-weight: bold;
+            
+        }
+        table{
+            border-collapse:collapse;
+            font-size: 17px;
+        }
+        table, th, td {
+            border: 1px solid black;
+            text-align: center;
+        }
+
+        th {
+            background-color: #66CC33;
+            color: black;
+            font-weight: bold;
+        }
+    </style>
+</head>
+    <body dir="rtl" onload="window.print();">
+        <center>
+        <img src="/Content/images/ceit.jpg" />
+            </center>
+        <h2>
+            نام و نام خانوادگی: دکتر @Model.User.Name @Model.User.Family
+            <br />
+            نام کاربری: @Model.User.UserName
+            <br />
+            رشته: @Request.GetUser().Field.Name
+            <br />
+
+        </h2>
+        @{
+
+
+            if (Model.QrCode != null)
+            {
+                MemoryStream ms = new MemoryStream();
+
+                /* Convert this image back to a base64 string */
+
+                Model.QrCode.Save(ms, System.Drawing.Imaging.ImageFormat.Png);
+                var base64 = Convert.ToBase64String(ms.ToArray());
+                <img src="data:image/x-png;base64,@base64" style="float: left;width: 200px"/>
+            }
+        }
+        <div style="float: left; clear: left"><h3 >کد تایید: @Model.ValidationCode</h3></div>
+        
+        <div style="float: left;clear: left;text-align: center; font-size:18px;margin-top: 100px">
+            
+            صحت لیست مورد تایید است.
+            <br />
+
+
+            @Model.User.Name @Model.User.Family
+            <br />
+            
+            @{
+                var pc = new PersianCalendar();
+                var thisDate = DateTime.Now;
+            }
+            @pc.GetYear(thisDate)/@pc.GetMonth(thisDate)/@pc.GetDayOfMonth(thisDate) ساعت:  @thisDate.ToString("HH:mm:ss")
+
+            
+            
+            
+        </div>
+        <div style="border: solid;border-width: 1px;width: 200px;height: 200px; float: left;clear: left">محل امضا:
+            
+
+        </div>
+        <div style="float: left;clear: left;margin-top: 50px">
+        @Html.ActionLink("خروج", MVC.Account.LogOff())                    
+            </div>
+        <table style="width: 380px; border: solid">
+            <tr style="text-align: right">
+                <th style="width: 80px">اولویت</th>
+                <th style="width: 300px">نام دانشجو</th>
+            </tr>
+            @foreach (var item in Model.UserPreferences)
+            {
+                <tr>
+                    <td >@item.Order</td>
+                    <td style="text-align: right;padding-right: 10px">@item.PrefrenceName</td>
+                </tr>
+            }
+        </table>
+        
+        
+        
+        
+        
+        
+
+    </body>
+</html>

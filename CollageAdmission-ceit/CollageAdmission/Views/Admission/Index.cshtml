@@ -1,0 +1,104 @@
+﻿@using CollageAdmission.DataModel
+@model System.Collections.Generic.Dictionary<CollageAdmission.DataModel.User, CollageAdmission.DataModel.User>
+<a id="baseUrl" href="@(Url.Action("GetPrefrencesUser", "Admission"))"></a>
+<script type="text/javascript">
+    function ShowUserPrefrences(user, name) {
+        var elem = $("<div title='" + name + "'></div>");
+        elem.html("در حال بارگذاری....<br /> لطفا کمی صبر کنید");
+        var url = $("#baseUrl")[0].href + '/' + user;
+        elem.load(url, function (response, status, xhr) {
+            //alert(status);
+        });
+        elem.dialog();
+    }
+
+    $(function () {
+        $(' tbody tr').hover(function () {
+            $(this).addClass('odd');
+        }, function () {
+            $(this).removeClass('odd');
+        });
+    });
+
+</script>
+<style>
+    ul, li {
+        display: inline-block;
+        padding: 0 20px;
+    }
+
+    table td, table th {
+        padding: 5px;
+        border-width: 0 1px 1px 0;
+    }
+
+    thead th {
+        background: #91c5d4;
+    }
+
+
+
+    tbody tr.odd {
+        background: #eeeff5;
+    }
+
+    tr:nth-child(even) {
+        background: #d5eaf0;
+    }
+
+    tr:nth-child(odd) {
+        background: #bcd9e1;
+    }
+</style>
+<ul>
+    @foreach (var en in new Entities().Fields)
+    {
+        <li>
+            @Html.ActionLink(en.Name, MVC.Admission.Index(en.Id))
+        </li>
+    }
+</ul>
+<table style="width:100%">
+    <tr>
+        <th>اولویت دانشجو</th>
+        <th>شماره دانشجویی</th>
+        <th>نام دانشجو</th>
+
+        <th>نام استاد</th>
+        <th>نام کاربری استاد</th>
+        <th>اولویت استاد</th>
+    </tr>
+
+    @foreach (var student in Model.OrderBy(p => p.Value.Family))
+    {
+
+    var u1 = student.Key.UserPrefrences.FirstOrDefault(p => p.PreferenceUserId == student.Value.UserId);
+    var o1 = u1 == null ? -1 : u1.Order;
+
+
+    var u2 = student.Value.UserPrefrences.FirstOrDefault(p => p.PreferenceUserId == student.Key.UserId);
+    var o2= u2 == null ? -1 : u2.Order;
+
+        <tr>
+            <td>@(o1) @(student.Key.Status==1?" تصادفی":"")</td>
+            <td><a href="javascript:ShowUserPrefrences('@student.Key.UserId','@student.Key.Name @student.Key.Family')" >@student.Key.UserName</a></td>
+            <td>@student.Key.Name @student.Key.Family</td>
+
+            <td>@student.Value.Name @student.Value.Family</td>
+            <td><a href="javascript:ShowUserPrefrences('@student.Value.UserId','@student.Value.Name @student.Value.Family')" >@student.Value.UserName</a></td>
+            <td>@(o2) @(student.Value.Status==1?" تصادفی":"")</td>
+        </tr>
+    }
+</table>
+
+<!--
+<div style="direction: ltr">
+    <br />
+    <br />
+    ==================================================<br />
+    Log<br />
+    ==================================================<br />
+    @@Html.Raw(TempData["Log"].ToString().Replace("\n", "<br /><br />"))
+
+</div>
+-->

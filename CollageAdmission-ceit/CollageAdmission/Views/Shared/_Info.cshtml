@@ -1,0 +1,43 @@
+﻿@using System.Globalization;
+@using CollageAdmission.Helpers;
+@{
+    //  var Database = new CollageAdmission.DataModel.Entities();
+    //  var prof_date = DateTime.Parse(Database.Configs.First(p => p.Name == "prof_date_end").Value);
+    // var student_date = DateTime.Parse(Database.Configs.First(p => p.Name == "student_date_end").Value);
+    //var prof_date_pers = prof_date.ToString("dddd d MMMM yyyy ساعت hh:mm", new CultureInfo("fa-IR"));
+    //var student_date_pers = student_date.ToString("dddd d MMMM yyyy ساعت hh:mm", new CultureInfo("fa-IR"));
+
+    //var current_date_pers = DateTime.Now.ToString("dddd d MMMM yyyy ساعت hh:mm", new CultureInfo("fa-IR"));
+    var prof_date_pers = CollageAdmission.Helpers.Utils.GetPersianTime(CollageAdmission.Helpers.Utils.GetSubmitTime("prof_date_end"));
+    var student_date_pers = CollageAdmission.Helpers.Utils.GetPersianTime(CollageAdmission.Helpers.Utils.GetSubmitTime("student_date_end"));
+    var prof_date_start_pers = CollageAdmission.Helpers.Utils.GetPersianTime(CollageAdmission.Helpers.Utils.GetSubmitTime("prof_date_start"));
+    var student_date_start_pers = CollageAdmission.Helpers.Utils.GetPersianTime(CollageAdmission.Helpers.Utils.GetSubmitTime("student_date_start"));
+    var current_date_pers = CollageAdmission.Helpers.Utils.GetPersianTime(DateTime.Now);
+}
+@{Layout = null;}
+<h2>اطلاعیه ها</h2>
+<ul class="list1">
+    <li>
+
+        <p><b>مهلت انتخاب دانشجویان:</b> <br />@student_date_start_pers <br />لغایت <br />@student_date_pers </p>
+    </li>
+    <li>
+        <p>
+            <b>مهلت انتخاب اساتید راهنما:</b> <br />@prof_date_start_pers <br />لغایت  <br />@prof_date_pers
+
+        </p>
+    </li>
+    <li>
+        <p>
+            <b>ساعت سیستم:</b> <br/>@current_date_pers
+        </p>
+
+    </li>
+    @*                        <li>
+            <p>توجه داشته باشید در صورت عدم تحویل پرینت اولویت تکمیل شده به آموزش تحصیلات تکمیلی، انتخاب شما مورد قبول نخواهد بود.</p>
+
+        </li>*@
+
+
+</ul>
+

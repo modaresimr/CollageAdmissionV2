@@ -1,0 +1,84 @@
+﻿@using CollageAdmission.Helpers
+<span id="status">
+
+
+    @if (Request.IsAuthenticated)
+    {
+        <text>
+
+        @Request.GetUser().Name @Request.GetUser().Family خوش آمدید!
+      
+
+        @Html.ActionLink("خروج", MVC.Account.LogOff())
+
+        </text>
+    }
+    else
+    {
+        <a onclick="Toggle('LoginPanel')">ورود</a>
+        <a onclick="Toggle('RegisterPanel')">ثبت نام</a>
+    }
+</span>
+
+
+<script type="text/javascript">
+    function Toggle(id) {
+        var element = $('#' + id);
+
+        var isVisible = element.is(':visible');
+        var extrnalVisible = $("#ExternalView").is(':visible');
+        @*
+        if (!isVisible && id == "LoginPanel") {
+            $.get("/Partial/Index/?id=../Account/_LoginPartial", null, function (data) {
+                $("#LoginPanel").html(data);
+            });
+        } else if (!isVisible && id == "RegisterPanel") {
+            $.get("/Partial/Index/?id=../Account/_RegisterPartial", null, function (data) {
+                $("#RegisterPanel").html(data);
+            });
+        }*@
+
+        if (extrnalVisible && isVisible) {
+            $("#ExternalView").slideUp(1000);
+
+        } else if (extrnalVisible && !isVisible) {
+            $("#ExternalView").children(":not(a)").hide(1000);
+            element.show(1000);
+
+        } else if (!extrnalVisible) {
+            $("#ExternalView").children(":not(a)").hide();
+
+            element.show();
+            $("#ExternalView").slideDown(1000);
+            //$("#ExternalView").slideDown(1000);
+        }
+
+
+    }
+    @*
+    function UpdateStatus() {
+        $.get("/Partial/Index/_StatusPartial", null, function (data) {
+            $("#status").html(data);
+        });
+    }
+    function LogoutUpdates() {
+        $.get("/Partial/Index/?id=../Account/_LoginPartial", null, function (data) {
+            $("#LoginPanel").html(data);
+        });
+    }*@
+</script>
+<div id="ExternalView" style="display: none;" class="specialForm module">
+    <a id="ExternalView_close_btn" onclick="Toggle('ExternalView')" style="position: absolute; left: 0; top: 0;">
+        <img src="/Images/icons/close.png" />
+    </a>
+    <div id="LoginPanel" style="display: none;">
+        @Html.Partial(MVC.Account.Views._LoginPartial, new CollageAdmission.Models.LoginModel())
+    </div>
+    <div id="ForgetPasswordPanel" style="display: none;">
+        @Html.Partial(MVC.Account.Views._ForgetPasswordPartial, new CollageAdmission.Models.ForgetPasswordModel())
+    </div>
+    <div id="RegisterPanel" style="display: none;">
+        @Html.Partial(MVC.Account.Views._RegisterPartial, new CollageAdmission.Models.RegisterModel())
+    </div>
+
+</div>

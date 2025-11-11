@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters>
+  <parameter name="DefaultConnection-Web.config Connection String" description="DefaultConnection Connection String used in web.config by the application to access the database." defaultValue="Data Source=172.23.128.173;Initial Catalog=Collage;Persist Security Info=True;User ID=mscceit;Password=Iran4u#123" tags="SqlConnectionString">
+    <parameterEntry kind="XmlFile" scope="C:\\D\\Projects\\CollageAdmission\\CollageAdmission-ceit\\CollageAdmission\\obj\\Debug\\Package\\PackageTmp\\Web\.config$" match="/configuration/connectionStrings/add[@name='DefaultConnection']/@connectionString" />
+  </parameter>
+  <parameter name="Entities-Web.config Connection String" description="Entities Connection String used in web.config by the application to access the database." defaultValue="metadata=res://*;provider=System.Data.SqlClient;provider connection string='Data Source=172.23.128.173;Initial Catalog=Collage;Persist Security Info=True;User ID=mscceit;Password=Iran4u#123'" tags="SqlConnectionString">
+    <parameterEntry kind="XmlFile" scope="C:\\D\\Projects\\CollageAdmission\\CollageAdmission-ceit\\CollageAdmission\\obj\\Debug\\Package\\PackageTmp\\Web\.config$" match="/configuration/connectionStrings/add[@name='Entities']/@connectionString" />
+  </parameter>
+</parameters>
